@@ -1,0 +1,36 @@
+body{
+    margin:0;
+    display: flex;
+    flex-wrap: nowrap;
+    position: fixed;
+}
+.class1{
+    display: flex;
+    flex-wrap: nowrap;
+    background-color:gray;
+    height:600px;
+    width:100px;
+}
+.box{
+    width:600px;
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+
+
+}
+.box0{
+    
+    height:100px;
+    background-color:chartreuse ;
+}
+.box1{
+   
+    height:400px;
+    background-color:whitesmoke;
+}
+.box2{
+    
+    height:100px;
+    background-color:chartreuse ;
+}
